@@ -1,4 +1,52 @@
 url: https://pip-technical-team.github.io/pipster/
 template:
   bootstrap: 5
-
+  bslib:
+    primary: '#674273'
+    navbar-bg: '#102a43'
+home:
+  title: Estimate indicators from grouped data
+  description: Use higher-level R functions for grouped-data poverty and distribution estimates built
+    on wbpip methodology.
+navbar:
+  light_switch: false
+  bg: dark
+  type: dark
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+    - ecosystem
+    right:
+    - search
+    - github
+  components:
+    ecosystem:
+      text: PIP ecosystem
+      href: https://pip-technical-team.github.io/metapip/
+reference:
+- title: Poverty and quantiles
+  contents:
+  - pipgd_pov_gap
+  - pipgd_pov_headcount
+  - pipgd_quantile
+  - pipgd_quantile_welfare_share
+  - pipgd_welfare_share_at
+- title: Lorenz models
+  contents:
+  - pipgd_params
+  - pipgd_select_lorenz
+  - pipgd_validate_lorenz
+- title: Input types and datasets
+  contents:
+  - as_pip
+  - identify_pip_type
+  - pip_gd
+  - pip_id
+  - pip_md
+  - pip_md_s
+- title: Other functions and data
+  contents:
+  - pipster
